@@ -1,7 +1,8 @@
 Welcome to the Selenium-Java-Tutorial POM wiki!
 
-1. Project Structure
-2. WebDriver setup & Base Class creation
-3. Use @DataProvider for storing none-sensitive test data
-4. 
+* Project Structure
+* WebDriver setup & Base Class creation (reading from file, @BeforeMethod, @AfterMethod, @AfterTest)
+* Use @DataProvider for storing none-sensitive test data
+* ThreadLocal<WebDriver> for parallel execution
+
 
