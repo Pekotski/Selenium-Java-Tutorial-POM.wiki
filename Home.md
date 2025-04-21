@@ -12,6 +12,6 @@ Welcome to the Selenium-Java-Tutorial POM wiki!
 * Fluent design for grouping logical behavior, like logins
 * When to use Exceptions if any, and when not to. Fighting bad practices of masking bugs
 * Try-Catch if you know what you doing
-* 
+* Working with persistent data
 
 
