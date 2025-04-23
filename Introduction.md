@@ -8,4 +8,6 @@ There is a Universe of basic Tutorials, but not so if you are looking for someth
 The Tutorial is designed that way, so anyone can benefit. There are basics implemented into the syntax, otherwise it would be impossible to automate anything without those behavioral actions, like click, send Keys, etc. That's just how Selenium works. But I wont be explaining how those actions work and why use those in particular, which means you will have to do some work on your own.
 
 My focus is on making it all working seamlessly, fluke free, and without common and not so common mistakes, like overusing exceptions catching.
+
+There is a natural order to the organization of the tutorial, meaning if you follow it from the beginning you will end up having a fully operational suit. Is it necessarily to follow it step-by-step? No, if you have some background in Selenium, then you can just skip to places of your interest.
     
