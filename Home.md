@@ -13,5 +13,6 @@ Welcome to the Selenium-Java-Tutorial POM wiki!
 * When to use Exceptions if any, and when not to. Fighting bad practices of masking bugs
 * Try-Catch if you know what you doing
 * Working with persistent data
+* Fluent interface for forms and complex search pages
 
 
